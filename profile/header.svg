@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 224" width="1080" height="224" role="img" aria-labelledby="title desc">
+  <title id="title">esp-blood</title>
+  <desc id="desc">ESP32-S3 microcontroller connected to a UART console displaying the greeting from the Blood example.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#394554"/>
+    </pattern>
+    <linearGradient id="board" x1="0" x2="1" y1="0" y2="0">
+      <stop stop-color="#0c1017"/><stop offset="1" stop-color="#141c26"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#303b4a"/><stop offset="1" stop-color="#171d27"/>
+    </linearGradient>
+    <g id="pins" stroke="#b0bbc7" stroke-width="5">
+      <path d="M-44 -68v-12m11 12v-12m11 12v-12m11 12v-12m11 12v-12m11 12v-12m11 12v-12m11 12v-12m11 12v-12"/>
+    </g>
+    <path id="drop" d="M0 -43L-27 -6A33 33 0 1 0 27 -6Z"/>
+  </defs>
+  <rect width="1080" height="224" rx="16" fill="url(#board)"/>
+  <rect x="480" width="600" height="224" rx="16" fill="url(#grid)" opacity=".62"/>
+  <g stroke="#405369" stroke-width="2" stroke-linejoin="round" fill="none">
+    <path d="M746 68H648L580 0M746 79H638L605 46H501M746 90H587L554 57H442M746 101H566L537 130H421"/>
+    <path d="M746 134H634L564 204H430M746 145H657L578 224M746 156H687L649 194H606M902 68H959L1027 0M902 79H979L1027 31H1080M902 90H995L1030 55H1080M902 101H1022L1064 143H1080M902 134H967L1039 206H1080M902 145H947L1026 224M902 156H934L990 212"/>
+    <path d="M780 34V21L760 1M791 34V13L778 0M857 34V20L877 0M868 34V24L892 0M780 190V204L760 224M791 190V213L780 224M857 190V204L877 224M868 190V214L878 224"/>
+    <g fill="#111721" stroke-width="3">
+      <circle cx="501" cy="46" r="5"/><circle cx="442" cy="57" r="5"/><circle cx="421" cy="130" r="5"/><circle cx="430" cy="204" r="5"/><circle cx="990" cy="212" r="5"/>
+    </g>
+  </g>
+  <g stroke="#ff4249" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M494 158H566L612 112H746M650 123H746M902 112H1004L1050 158H1080M902 123H982L1024 165H1041"/>
+    <g fill="#0c1017"><circle cx="494" cy="158" r="6"/><circle cx="650" cy="123" r="5"/><circle cx="1041" cy="165" r="5"/></g>
+  </g>
+  <g transform="translate(824 112)">
+    <use href="#pins"/><use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+    <rect x="-68" y="-68" width="136" height="136" rx="9" fill="url(#chip)" stroke="#778698" stroke-width="2"/>
+    <rect x="-57" y="-57" width="114" height="114" rx="4" fill="#10151c" stroke="#424e5d"/>
+    <circle cx="-46" cy="-46" r="4" fill="#a7b3c3"/>
+    <use href="#drop" fill="#ff363d"/>
+    <path d="M20 10A20 20 0 1 0 13 26M-20 10H20" fill="none" stroke="#10151c" stroke-width="8"/>
+    <circle cx="20" cy="10" r="7" fill="#10151c"/>
+  </g>
+  <text x="48" y="59" font-family="monospace" font-size="19" letter-spacing="3" fill="#abbfd2">ESP32-S3  /  XTENSA</text>
+  <text x="44" y="133" font-family="Arial,Helvetica,sans-serif" font-weight="bold" letter-spacing="-3" font-size="78" fill="#f5f8fb">esp-blood</text>
+  <text x="48" y="181" font-family="monospace" font-size="23" fill="#edf3fb"><tspan fill="#ff535a">UART0  › </tspan>ESP-BLOOD S3 OK</text>
+</svg>
