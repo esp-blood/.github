@@ -6,6 +6,11 @@
 你可以让程序直接从 Flash 独立启动，也可以在现有的 ESP-IDF 项目中调用 Blood 函数。
 本次源码预览版仅使用一个 Xtensa 核心（CPU0）。
 
+七个仓库的 `v0.1.0-alpha` 标签共包含 217 个 `.blood` 文件，GitHub 的语言统计尚未计入这些文件。
+可以直接阅读 [GPIO 驱动](https://github.com/esp-blood/esp-hal/blob/v0.1.0-alpha/esp-hal/esp32s3/gpio.blood)、
+[ROM 镜像打包工具](https://github.com/esp-blood/esp-tools/blob/v0.1.0-alpha/commands/pack/image.blood)
+和 [Watcher 界面](https://github.com/esp-blood/demos/blob/v0.1.0-alpha/examples/watcher-native/ui.blood) 的 Blood 源码。
+
 ## 在 QEMU 中运行第一个程序
 
 在搭载 Apple 芯片的 Mac 上，将 [esp-hal](https://github.com/esp-blood/esp-hal/blob/v0.1.0-alpha/README.zh_CN.md)

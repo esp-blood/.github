@@ -6,6 +6,11 @@
 Boot a standalone program directly from flash or call Blood functions from an existing ESP-IDF project.
 This source preview targets one Xtensa core (CPU0).
 
+The seven `v0.1.0-alpha` tags contain 217 `.blood` files that GitHub’s language chart omits.
+Read the [GPIO driver](https://github.com/esp-blood/esp-hal/blob/v0.1.0-alpha/esp-hal/esp32s3/gpio.blood),
+[ROM image packer](https://github.com/esp-blood/esp-tools/blob/v0.1.0-alpha/commands/pack/image.blood)
+or [Watcher UI](https://github.com/esp-blood/demos/blob/v0.1.0-alpha/examples/watcher-native/ui.blood).
+
 ## Run your first program in QEMU
 
 On a Mac with Apple silicon, clone the `v0.1.0-alpha` tags of [esp-hal](https://github.com/esp-blood/esp-hal) and
